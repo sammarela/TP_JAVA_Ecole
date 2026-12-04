@@ -48,7 +48,7 @@ public class Etudiant extends Personne{
 	    public void AfficherInfos() {
 	    	super.AfficherInfos();
 	    	
-	    	System.out.println("Son matricule est : " + this.matricule + " et Son Moyenne est " + calculerMoyenne());
+	    	System.out.println("Son matricule est : " + this.matricule + " et Son Moyenne est " + calculerMoyenne()  );
 	    }
 	
 	
